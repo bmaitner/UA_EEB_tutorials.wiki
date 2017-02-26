@@ -2,7 +2,7 @@ This repository is intended as a common location for EEB students at UA (althoug
 
 Potential topics:
 
-*GIS in R (and why ARCGIS is for chumps)
-*The BIEN R package (for anyone who needs botanical data)
-*How to use Cyverse
-*Data cleaning tools and tips
+* GIS in R (and why ARCGIS is for chumps)
+* The BIEN R package (for anyone who needs botanical data)
+* How to use Cyverse
+* Data cleaning tools and tips
