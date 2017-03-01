@@ -6,3 +6,5 @@ Potential topics:
 * The BIEN R package (for anyone who needs botanical data)
 * How to use Cyverse
 * Data cleaning tools and tips
+* Ridge regression? (e.g. `lm.ridge` in `MASS`)
+* Lasso regression?
