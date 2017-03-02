@@ -41,3 +41,21 @@ biome<-readOGR(dsn = "C:/Users/Brian/Desktop/Range maps/official_teow/official",
 
 biome@proj4string #we see this is a basic wgs84 projection
 ```
+
+## Plotting data
+
+Let's say we have some occurrence points we want to plot. How do we do what?
+
+We can use BIEN for some test data:
+
+```{r}
+install.packages(c("BIEN","maps"))
+library(BIEN)
+library(maps)
+occurrences <- BIEN_occurrence_species("Xanthium strumarium")
+map('world')
+points(occurrences[3:2])
+
+#And with only a few lines we can now see where this species is found.  Easy, right?
+```
+
