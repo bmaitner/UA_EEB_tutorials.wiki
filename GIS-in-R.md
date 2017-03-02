@@ -58,4 +58,4 @@ points(occurrences[3:2])
 
 #And with only a few lines we can now see where this species is found.  Easy, right?
 ```
-
+![](https://github.com/bmaitner/UA_EEB_tutorials/blob/master/Media/basic_xs_occ_plot.png)
