@@ -68,7 +68,7 @@ To make things easier on ourselves, we might want to convert our points into a `
 
 crs<-CRS("+proj=longlat +datum=WGS84 +no_defs +ellps=WGS84 +towgs84=0,0,0 " )
 
-#Next, we need to convert our set of lat/long coordinates to a Spatial* object by associating them with a CRS.
+#Next, we need can convert our set of lat/long coordinates to a Spatial* object by associating them with a CRS.
 #We can do this using the SpatialPoints function.
 #We need to supply the function with a set of coordinates.  These coordinates should not contain NA's and the first column should be longitude, the second column latitude.  This is why we use occurrences[3:2], rather than [2:3]: latitude comes first in the occurrences object, but we need to reverse the order for the SpatialPoints function.
 
@@ -76,5 +76,13 @@ points <- SpatialPoints(coords = na.omit(occurrences[3:2]),proj4string = crs)
 
 #Note that if we want to include data with the points, we need to use SpatialPointsDataFrame()
 
+#Since we've stored our set of points as a SpatialPoints file, it now has additional data attached.
+#Among this data is a bounding box attribute (points@bbox), which contains the min/max long and lat.
+#We can use this bbox to set the x and y limits of our world map to zoom in on useful areas.
+
+map('world',xlim=points@bbox[c(1,3)],ylim=points@bbox[c(2,4)],fill = T,col="grey")
+points(points,col="red",pch=19,cex=.5)
 
 ```
+![](https://github.com/bmaitner/UA_EEB_tutorials/blob/master/Media/xs_occurrences_colored.png)
+
