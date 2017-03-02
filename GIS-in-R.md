@@ -1,5 +1,23 @@
 # GIS Basics
 
+## Data types
+
+* Vector
+
+Vector data consists of points and lines, typically with additional associated data.
+
+1. Points.  Typically stored as a `SpatialPointsDataFrame` in R.
+2. Lines: a set of connected points.  Typically stored as a `SpatialLinesDataFrame`in R.
+3. Polygons: set of of connected points that form a closed loop. Typically stored as a `SpatialPolygonsDataFrame` in R.
+
+Examples of vector data you will likely come across are occurrence points and range maps (polygons).
+
+* Raster
+
+Raster data consists of a rectangle composed of pixels.  Each raster has an associated number of rows, cells, pixels, and an extent and resolution.  The extent of the raster is the set of minimum and maximum x and y values describing the area that raster covers.  The resolution of the raster is the size of each pixel.
+
+Examples of raster data you are likely to see include climate data, land cover data and remote sensing data.
+
 ## Reading data
 
 ### Shapefiles
