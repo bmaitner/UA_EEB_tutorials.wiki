@@ -59,3 +59,22 @@ points(occurrences[3:2])
 #And with only a few lines we can now see where this species is found.  Easy, right?
 ```
 ![](https://github.com/bmaitner/UA_EEB_tutorials/blob/master/Media/basic_xs_occ_plot.png)
+
+
+To make things easier on ourselves, we might want to convert our points into a `SpatialPoints` format:
+
+```{r}
+#First, we need to define out coordinate reference system (CRS).  These data happen to be in WGS84, which is the most commonly used.  So, we can make an object called "crs" to store our CRS.
+
+crs<-CRS("+proj=longlat +datum=WGS84 +no_defs +ellps=WGS84 +towgs84=0,0,0 " )
+
+#Next, we need to convert our set of lat/long coordinates to a Spatial* object by associating them with a CRS.
+#We can do this using the SpatialPoints function.
+#We need to supply the function with a set of coordinates.  These coordinates should not contain NA's and the first column should be longitude, the second column latitude.  This is why we use occurrences[3:2], rather than [2:3]: latitude comes first in the occurrences object, but we need to reverse the order for the SpatialPoints function.
+
+points <- SpatialPoints(coords = na.omit(occurrences[3:2]),proj4string = crs)
+
+#Note that if we want to include data with the points, we need to use SpatialPointsDataFrame()
+
+
+```
