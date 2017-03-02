@@ -1,14 +1,3 @@
----
-title: "RBIEN Tutorial"
-author: "Brian Maitner"
-date: "January 1, 2017"
-output: html_document
----
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
-
 # Setup
 
 ```{r message=F,warning=FALSE, results='hide'}
