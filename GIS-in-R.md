@@ -1,4 +1,4 @@
-# GIS tips and tricks
+# GIS Basics
 
 ## Reading data
 
